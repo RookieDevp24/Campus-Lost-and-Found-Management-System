@@ -1,0 +1,20 @@
+{
+  "name": "lostfound-backend",
+  "version": "1.0.0",
+  "description": "Lost and Found Management System Backend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "Harshini Somangali",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.3",
+    "nodemon": "^3.1.10",
+    "react-router-bootstrap": "^0.26.3"
+  }
+}
